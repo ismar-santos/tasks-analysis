@@ -1,8 +1,14 @@
+'''
+Configura autenticação das APIs REST e identificação da lista do Tasks e planilha do Sheets.
+'''
+
 import os
 
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
+
+
 
 TASKLIST_ID = 'b2lGNTdydFVJVDMtNmJ6aw'
 SPREADSHEET_ID = "1TWKBUT_2I6ZjNCvS4hxintxeTWw_8iOtucG4zL9FEOk"

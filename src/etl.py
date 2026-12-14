@@ -1,3 +1,8 @@
+'''
+Define as funções de ETL: extração de dados com Tasks API, transformação de colunas importantes
+e carga com Sheets API. 
+'''
+
 import pandas as pd
 from datetime import datetime
 
@@ -6,8 +11,9 @@ from googleapiclient.errors import HttpError
 
 from config import TASKLIST_ID, SPREADSHEET_ID, SPREADSHEET_RANGE
 
-# Extração
 
+
+# Extração
 def get_tasks(creds):
     try:
         service = build('tasks', 'v1', credentials=creds)
@@ -25,7 +31,6 @@ def get_tasks(creds):
         return err
 
 # Transformação
-
 def transform_tasks(df):
     df = df.rename(columns={'id': 'task_id'}) # Para conformidade com chave estrangeira da tabela events
     date = datetime.now().date()
@@ -35,7 +40,6 @@ def transform_tasks(df):
     return df[['task_id', 'date', 'completed']]
 
 # Carga
-
 def update_sheets(df, creds):
     try:
         service = build('sheets', 'v4', credentials=creds)
@@ -53,7 +57,8 @@ def update_sheets(df, creds):
             )
             .execute()
         )
-        print(f'{(result.get('updates').get('updatedRows'))} linhas adicionadas')
+        print('Pipeline executado com sucesso.')
+        print(f'{(result.get('updates').get('updatedRows'))} linhas adicionadas.')
     
     except HttpError as err:
         print(err)

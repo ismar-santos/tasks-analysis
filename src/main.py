@@ -1,5 +1,11 @@
+'''
+Orquestra a execução do pipeline ETL.
+'''
+
 from config import creds_tasks, creds_sheets
 import etl
+
+
 
 def main():
     df = etl.get_tasks(creds_tasks)
