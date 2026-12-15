@@ -70,7 +70,7 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
 ### Modelo de dados
 
 <p align="center">
-    <center><img src="docs/images/data_model.png" width=750></center>
+    <img src="docs/images/data_model.png" width=750>
 </p>
 
 ### Visualização
