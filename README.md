@@ -8,7 +8,9 @@ Pipeline de dados desenvolvido em Python para extração, transformação e carg
 
 ## Fluxo de dados
 
-<center><img src="images/data_flow.svg" width=750></center>
+<p align="center">
+    <img src="docs/images/data_flow.svg" width=750>
+</p>
 
 ## Tecnologias utilizadas
 
@@ -67,7 +69,9 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
 
 ### Modelo de dados
 
-<center><img src="images/data_model.png" width=750></center>
+<p align="center">
+    <center><img src="docs/images/data_model.png" width=750></center>
+</p>
 
 ### Visualização
 
@@ -83,9 +87,10 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
 - Ferramenta de gerenciamento de pacotes pip.
 - Projeto no Google Cloud.
 - Conta Google com acesso ao Google Tasks e Google Sheets.
-- Lista no Google Tasks.
+- Lista no Google Tasks com tarefas.
 - Planilha no Google Sheets com as abas tasks e status de acordo com o [modelo de dados](#modelo-de-dados).
-- A mesma planilha configurada como fonte de dados no relatório Power BI.
+- Informações das tarefas inseridas na tabela da aba tasks (ver `docs/data_dictionary.md`).
+- Planilha configurada como fonte de dados no relatório Power BI.
 
 ### Autenticação
 
@@ -124,4 +129,4 @@ python src/main.py
 ## Possíveis melhorias
 
 - Implementação de logs e tratamento de falhas.
-- Agendamento diário da execução do pipeline utilizando GitHub Actions ou servidor na nuvem.
+- Automatização utilizando GitHub Actions ou servidor na nuvem.
