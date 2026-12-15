@@ -8,7 +8,7 @@ Pipeline de dados desenvolvido em Python para extração, transformação e carg
 
 ## Fluxo de dados
 
-<img src="images/data_flow.svg" width=500>
+<center><img src="images/data_flow.svg" width=750></center>
 
 ## Tecnologias utilizadas
 
@@ -51,9 +51,9 @@ Os dados das tarefas são obtidos por meio da Tasks API, utilizando autenticaç�
 ### 2. Transformação
 
 Os dados extraídos em JSON são processados com pandas, passando pelas seguintes etapas:
-- A coluna id é renomeada para conformidade com chave estrangeira.
+- A coluna `id` é renomeada para conformidade com chave estrangeira.
 - É criada uma nova coluna e preenchida com a data atual para referência temporal dos registros.
-- A coluna completed, originalmente contendo o datetime da conclusão das tarefas quando concluídas e NaN quanto não são concluídas, é convertida para booleano.
+- A coluna `completed`, originalmente contendo o datetime da conclusão das tarefas quando concluídas e valor nulo quando não são concluídas, é convertida para booleano.
 
 ### 3. Carga
 
@@ -61,11 +61,13 @@ O DataFrame resultante é inserido numa planilha por meio da Sheets API, também
 
 ## Power BI
 
+### Relatório
+
+A planilha é utilizada como fonte de dados para um relatório desenvolvido no Power BI. O arquivo .pbix está disponível no repositório para consulta da modelagem, medidas DAX e visualizações desenvolvidas, além de permitir a reprodução do projeto.
+
 ### Modelo de dados
 
-A planilha é utilizada como fonte para um relatório desenvolvido no Power BI.
-
---
+<center><img src="images/data_model.png" width=750></center>
 
 ### Visualização
 
@@ -79,12 +81,11 @@ A planilha é utilizada como fonte para um relatório desenvolvido no Power BI.
 
 - Python 3.10.7 ou superior.
 - Ferramenta de gerenciamento de pacotes pip.
-- Um projeto no Google Cloud.
+- Projeto no Google Cloud.
 - Conta Google com acesso ao Google Tasks e Google Sheets.
-
-### Criação da lista de tarefas e planilha
-
-1. 
+- Lista no Google Tasks.
+- Planilha no Google Sheets com as abas tasks e status de acordo com o [modelo de dados](#modelo-de-dados).
+- A mesma planilha configurada como fonte de dados no relatório Power BI.
 
 ### Autenticação
 
@@ -93,7 +94,7 @@ A planilha é utilizada como fonte para um relatório desenvolvido no Power BI.
 3. Acesse [Clientes](https://console.cloud.google.com/auth/clients), clique em Criar cliente, escolha Tipo de aplicativo > App para computador, dê um nome e finalize.
 4. Baixe o arquivo JSON renomeiando-o para `credentials.json`.
 
-### Instalação e execução
+### Instalação
 
 1. Clone o repositório:
 ```bash
@@ -103,16 +104,24 @@ cd tasks_analysis
 
 2. Crie a pasta `google_api_config` e mova à ela o arquivo `credentials.json`.
 
-3. Instale as dependências:
+3. Em `src/config.py` atribua os ids da lista de tarefas e da planilha às constantes `TASKLIST_ID` e `SPREADSHEET_ID`, respectivamente.
+
+4. Instale as dependências:
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Execute o script principal:
+5. Execute o script principal:
 ```bash
 python src/main.py
 ```
 
+### Automatização
+
+1. Agende uma execução diária do passo 5.
+2. Para um horário posterior, agende uma atualização diária da fonte de dados no Power BI service.
+
 ## Possíveis melhorias
 
 - Implementação de logs e tratamento de falhas.
+- Agendamento diário da execução do pipeline utilizando GitHub Actions ou servidor na nuvem.
