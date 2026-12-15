@@ -1,5 +1,5 @@
 '''
-Define as funções de ETL: extração de dados com Tasks API, transformação de colunas importantes
+Implementa as funções de ETL: extração de dados com Tasks API, transformação de colunas importantes
 e carga com Sheets API. 
 '''
 
