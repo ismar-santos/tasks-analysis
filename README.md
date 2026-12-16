@@ -48,10 +48,11 @@ Observe que há 5 perguntas específicas no total.
 ```text
 tasks_analysis/
 |
-├── docs/                       # Arquivos da documentação
-│   ├── images/
+├── docs/                       
+│   ├── images/                 # Imagens da documentação
 │   │   ├── data_flow.svg
-│   │   └── data_model.png
+│   │   ├── data_model.png
+│   │   └── report.png
 │   └── data_dictionary.md      # Dicionário de dados
 |
 ├── src/
