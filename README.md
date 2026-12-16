@@ -2,9 +2,13 @@
 
 Pipeline de dados desenvolvido em Python para extração, transformação e carga de informações do Google Tasks para o Google Sheets, utilizando APIs REST. Os dados são consumidos por um relatório Power BI para análise e visualização.
 
+## Resultado final
+
+![Relatório](docs/images/report.png)
+
 ## Utilidade
 
-Imagine que você tem uma lista no Google Tasks contendo tarefas diárias e semanais, sejam profissionais ou pessoais. Por meio de um relatório, o projeto permite:
+Imagine que você tem uma lista no Google Tasks contendo tarefas diárias e semanais, sejam profissionais ou pessoais. Por meio do relatório, o projeto permite:
 
 - **Acompanhar o desempenho:** verificar taxas de conclusão das tarefas.
 - **Identificar dificuldades:** visualizar quais tarefas são mais negligenciadas.
@@ -21,7 +25,7 @@ Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 > Nos últimos 7 dias, qual o percentual de tarefas diárias/semanais/gerais concluídas?<br>
 > Nos últimos 7 dias, quais são as tarefas diárias/semanais menos concluídas?
 
-Observe que há 5 perguntas específicas no total. Apesar de no relatório ser possível escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
+Observe que há 5 perguntas específicas no total. Embora o relatório permita escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
 
 ## Tecnologias utilizadas
 
@@ -94,14 +98,6 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
     <img src="docs/images/data_model.png" width=750>
 </p>
 
-### Visualização
-
-![Relatório](docs/images/report.png)
-
-O acesso público para visualização do relatório acima não é disponibilizado por conta da natureza contínua da análise.
-
-O único visual que não considera o filtro do período de análise é o último, que considera fixamente os últimos 30 dias.
-
 ## Instruções para execução
 
 ### Pré-requisitos
@@ -118,7 +114,7 @@ O único visual que não considera o filtro do período de análise é o último
 ### Autenticação
 
 1. Acesse [Biblioteca de APIs](https://console.cloud.google.com/apis/library) e ative o acesso às APIs do Tasks e Sheets.
-2. Acesse [Branding](https://console.cloud.google.com/auth/branding), clique em Começar e preencha as informações. Em Público, selecione Interno.
+2. Acesse [Branding](https://console.cloud.google.com/auth/branding), clique em Vamos começar e preencha as informações. Em Público, selecione Interno.
 3. Acesse [Clientes](https://console.cloud.google.com/auth/clients), clique em Criar cliente, escolha Tipo de aplicativo > App para computador, dê um nome e finalize.
 4. Baixe o arquivo JSON renomeiando-o para `credentials.json`.
 
