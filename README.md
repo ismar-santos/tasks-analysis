@@ -5,12 +5,12 @@ Pipeline de dados desenvolvido em Python para extração, transformação e carg
 ## Perguntas que o projeto responde
 
 Pergunta principal:
-> <p style="text-align:center; font-weight: bold">Como foi o desempenho da conclusão de tarefas nos últimos dias?</p>
+> Como foi o desempenho da conclusão de tarefas nos últimos dias?
 
 Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 
-**Nos últimos 7 dias, qual o percentual de tarefas diárias/semanais/gerais concluídas?<br>
-Nos últimos 7 dias, quais são as tarefas diárias/semanais menos concluídas?**
+> Nos últimos 7 dias, qual o percentual de tarefas diárias/semanais/gerais concluídas?<br>
+> Nos últimos 7 dias, quais são as tarefas diárias/semanais menos concluídas?
 
 Observe que há 5 perguntas específicas no total. Apesar de no relatório ser possível escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
 
