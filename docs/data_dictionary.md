@@ -8,7 +8,7 @@ Informações de cada tarefa.
 
 | Coluna | Tipo | Descrição | Exemplo |
 | --- | --- | --- | --- |
-| `id` | Texto | Chave primária da tarefa | bGs0a1VGV1lPOW5QQ2t6cQ |
+| `id` | Texto | Chave primária da tarefa (original do Google Tasks) | bGs0a1VGV1lPOW5QQ2t6cQ |
 | `title` | Texto | Título da tarefa | Verificar chamados |
 | `weekly` | Booleano | Indica se é uma tarefa semanal (verdadeiro) ou diária (falso) |  |
 

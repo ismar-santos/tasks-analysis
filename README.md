@@ -2,6 +2,15 @@
 
 Pipeline de dados desenvolvido em Python para extração, transformação e carga de informações do Google Tasks para o Google Sheets, utilizando APIs REST. Os dados são consumidos por um relatório Power BI para análise e visualização.
 
+## Utilidade
+
+Imagine que você tem uma lista no Google Tasks contendo tarefas diárias e semanais, sejam profissionais ou pessoais. Por meio de um relatório, o projeto permite:
+
+- **Acompanhar o desempenho:** verificar taxas de conclusão das tarefas.
+- **Identificar dificuldades:** visualizar quais tarefas são mais negligenciadas.
+
+Dessa forma, o projeto transforma registros de atividades cotidianas em informações que auxiliam na avaliação da **produtividade**, realização de **objetivos** e tomada de **decisões**.
+
 ## Perguntas que o projeto responde
 
 Pergunta principal:
@@ -13,10 +22,6 @@ Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 > Nos últimos 7 dias, quais são as tarefas diárias/semanais menos concluídas?
 
 Observe que há 5 perguntas específicas no total. Apesar de no relatório ser possível escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
-
-## Exemplo de uso
-
-
 
 ## Fluxo de dados
 
@@ -142,3 +147,4 @@ python src/main.py
 
 - Implementação de logs e tratamento de falhas.
 - Automatização utilizando GitHub Actions ou servidor na nuvem.
+- Adicionar análises temporais.
