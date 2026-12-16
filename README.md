@@ -109,8 +109,8 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
 - Projeto no Google Cloud.
 - Conta Google com acesso ao Google Tasks e Google Sheets.
 - Lista no Google Tasks com tarefas.
-- Planilha no Google Sheets com as abas tasks e status de acordo com o [modelo de dados](#modelo-de-dados).
-- Informações das tarefas inseridas na tabela da aba tasks (ver `docs/data_dictionary.md`).
+- Planilha no Google Sheets com as abas tasks e status de acordo com `docs/data_dictionary.md`.
+- Informações das tarefas inseridas na tabela da aba tasks.
 - Planilha configurada como fonte de dados no relatório Power BI.
 
 ### Autenticação
