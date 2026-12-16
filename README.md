@@ -1,4 +1,4 @@
-# Análise de Tarefas (Pipeline ETL)
+# Análise de Tarefas - Pipeline ETL
 
 Pipeline de dados desenvolvido em Python para extração, transformação e carga de informações do Google Tasks para o Google Sheets, utilizando APIs REST. Os dados são consumidos por um relatório Power BI para análise e visualização.
 
@@ -22,10 +22,11 @@ Pergunta principal:
 
 Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 
-> Nos últimos 7 dias, qual o percentual de tarefas diárias/semanais/gerais concluídas?<br>
-> Nos últimos 7 dias, quais são as tarefas diárias/semanais menos concluídas?
+> Qual o percentual de tarefas diárias/semanais/gerais concluídas nos últimos 7 dias?<br>
+> Quais são as tarefas diárias menos concluídas nos últimos 7 dias?
+> Quais são as tarefas semanais menos concluídas nos últimos 30 dias?
 
-Observe que há 5 perguntas específicas no total. Embora o relatório permita escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
+Observe que há 5 perguntas específicas no total.
 
 ## Tecnologias utilizadas
 
