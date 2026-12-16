@@ -23,12 +23,6 @@ Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 
 Observe que há 5 perguntas específicas no total. Apesar de no relatório ser possível escolher outros períodos de análise, a escolha de 7 dias vem da existência de tarefas semanais.
 
-## Fluxo de dados
-
-<p align="center">
-    <img src="docs/images/data_flow.svg" width=750>
-</p>
-
 ## Tecnologias utilizadas
 
 - **Python**: desenvolvimento do pipeline.
@@ -37,6 +31,12 @@ Observe que há 5 perguntas específicas no total. Apesar de no relatório ser p
 - **Google Sheets API**: carga dos dados em uma planilha.
 - **OAuth 2.0**: autorização de acesso às APIs.
 - **Power BI**: modelagem, análise e visualização dos dados.
+
+## Fluxo de dados
+
+<p align="center">
+    <img src="docs/images/data_flow.svg" width=750>
+</p>
 
 ## Estrutura do projeto
 
@@ -54,7 +54,7 @@ tasks_analysis/
 │   ├── etl.py                  # Implementação das funções de extração, transformação e carga
 │   └── main.py                 # Ponto de entrada, orquestração e execução do pipeline
 |
-├── google_api_config/          # Arquivos de autenticação das APIs (não versionada)
+├── google_api_config/          # Arquivos de autenticação das APIs (pasta não versionada)
 │   ├── credentials.json
 │   ├── token_tasks.json
 │   └── token_sheets.json
@@ -96,11 +96,13 @@ A planilha é utilizada como fonte de dados para um relatório desenvolvido no P
 
 ### Visualização
 
-**Acesso público do relatório**: [Visualizar no Power BI](https://app.powerbi.com/view?r=eyJrIjoiZTljNGQ4ZjYtYzdlMC00YWU4LThlMjUtYzJmMjgzMWFiZDVjIiwidCI6Ijk4YzVhMjdiLTg4MzItNDU4OS1hY2VhLTkyNzI2MmRhM2NkMSJ9)
+![Relatório](docs/images/report.png)
 
-[Adicionar imagem do relatório]
+O acesso público para visualização do relatório acima não é disponibilizado por conta da natureza contínua da análise.
 
-## Instruções para execução do projeto
+O único visual que não considera o filtro do período de análise é o último, que considera fixamente os últimos 30 dias.
+
+## Instruções para execução
 
 ### Pré-requisitos
 
