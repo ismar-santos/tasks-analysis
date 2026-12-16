@@ -22,7 +22,8 @@ def get_tasks(creds):
         results = service.tasks().list(
             tasklist=TASKLIST_ID,
             showCompleted=True,
-            showHidden=True
+            showHidden=True,
+            maxResults=100
         ).execute()
 
         return  pd.json_normalize(results['items'])
@@ -46,19 +47,16 @@ def update_sheets(df, creds):
 
         # Chama a Sheets API
         sheet = service.spreadsheets()
-        result = (
-            sheet.values()
-            .append(
-                spreadsheetId=SPREADSHEET_ID,
-                range=SPREADSHEET_RANGE,
-                insertDataOption='INSERT_ROWS',
-                valueInputOption='USER_ENTERED',
-                body={'values': df.values.tolist()}
-            )
-            .execute()
-        )
+        result = sheet.values().append(
+            spreadsheetId=SPREADSHEET_ID,
+            range=SPREADSHEET_RANGE,
+            insertDataOption='INSERT_ROWS',
+            valueInputOption='USER_ENTERED',
+            body={'values': df.values.tolist()}
+        ).execute()
+        
         print('Pipeline executado com sucesso.')
-        print(f'{(result.get('updates').get('updatedRows'))} linhas adicionadas.')
+        print(f"{(result.get('updates').get('updatedRows'))} linhas adicionadas.")
     
     except HttpError as err:
         print(err)
