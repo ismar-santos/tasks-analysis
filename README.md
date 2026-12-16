@@ -23,7 +23,7 @@ Pergunta principal:
 Para respondê-la, dividimos em perguntas mais específicas e objetivas:
 
 > Qual o percentual de tarefas diárias/semanais/gerais concluídas nos últimos 7 dias?<br>
-> Quais são as tarefas diárias menos concluídas nos últimos 7 dias?
+> Quais são as tarefas diárias menos concluídas nos últimos 7 dias?<br>
 > Quais são as tarefas semanais menos concluídas nos últimos 30 dias?
 
 Observe que há 5 perguntas específicas no total.
