@@ -42,23 +42,27 @@ Observe que há 5 perguntas específicas no total. Apesar de no relatório ser p
 
 ```text
 tasks_analysis/
-│
-├── google_api_config/          # Arquivos de autenticação das APIs
-│   ├── credentials.json
-│   ├── token_tasks.json
-│   └── token_sheets.json
-│
-├── images/                     # Imagens utilizadas na documentação
-│   └── data_flow.svg
-│
+|
+├── docs/                       # Arquivos da documentação
+│   ├── images/
+│   │   ├── data_flow.svg
+│   │   └── data_model.png
+│   └── data_dictionary.md      # Dicionário de dados
+|
 ├── src/
 │   ├── config.py               # Configurações e autenticação das APIs
 │   ├── etl.py                  # Implementação das funções de extração, transformação e carga
 │   └── main.py                 # Ponto de entrada, orquestração e execução do pipeline
-│
+|
+├── google_api_config/          # Arquivos de autenticação das APIs (não versionada)
+│   ├── credentials.json
+│   ├── token_tasks.json
+│   └── token_sheets.json
+|
+├── tasks.pbix                  # Relatório Power BI (modelo de dados, medidas DAX e visualizações)
 ├── .gitignore
-├── requirements.txt
-└── README.md
+├── README.md
+└── requirements.txt
 ```
 
 ## Etapas do pipeline
