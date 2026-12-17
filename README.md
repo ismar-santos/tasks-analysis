@@ -149,6 +149,7 @@ python src/main.py
 
 ## Possíveis melhorias
 
-- Implementação de logs e tratamento de falhas.
-- Automatização utilizando GitHub Actions ou servidor na nuvem.
+- Implementar logs e tratamento de falhas.
+- Automatizar utilizando GitHub Actions ou servidor na nuvem.
+- Facilitar configuração e instalação do projeto
 - Adicionar análises temporais.

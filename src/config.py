@@ -11,8 +11,8 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 
 
 TASKLIST_ID = 'b2lGNTdydFVJVDMtNmJ6aw'
-SPREADSHEET_ID = "1TWKBUT_2I6ZjNCvS4hxintxeTWw_8iOtucG4zL9FEOk"
-SPREADSHEET_RANGE = "status!A2:C"
+SPREADSHEET_ID = '1NzQ3CBrqYT-XiAAVLqnLiHmYjO5CQpazjopfPAvgSCk'
+SPREADSHEET_RANGE = 'status!A2:C'
 # Se modificar algum dos escopos abaixo, exclua o json correspondente
 SCOPES_TASKS = ['https://www.googleapis.com/auth/tasks.readonly']
 SCOPES_SHEETS = ['https://www.googleapis.com/auth/spreadsheets']
