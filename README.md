@@ -153,3 +153,8 @@ python src/main.py
 - Automatizar utilizando GitHub Actions ou servidor na nuvem.
 - Facilitar configuração e instalação do projeto
 - Adicionar análises temporais.
+
+## Contato
+
+ismar1875@gmail.com<br>
+[LinkedIn](https://www.linkedin.com/in/ismar-santos/)
