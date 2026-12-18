@@ -33,7 +33,7 @@ def get_tasks(creds):
 
 # Transformação
 def transform_tasks(df):
-    df = df.rename(columns={'id': 'task_id'}) # Para conformidade com chave estrangeira da tabela events
+    df = df.rename(columns={'id': 'task_id'}) # Para conformidade com chave estrangeira da tabela status
     date = datetime.now().date()
     df['date'] = str(date) # Data atual para os novos dados
     df['completed'] = df['completed'].apply(pd.notna) # Converte coluna completed para booleano
